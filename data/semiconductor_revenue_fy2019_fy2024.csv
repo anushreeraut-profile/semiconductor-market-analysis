@@ -1,0 +1,72 @@
+ticker,company,segment,fiscal_year,fiscal_year_end,revenue_usd_millions,source_form,revenue_tag
+NVDA,NVIDIA,GPUs and AI accelerators,2019,2019-01-27,11716.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+NVDA,NVIDIA,GPUs and AI accelerators,2020,2020-01-26,10918.0,10-K,Revenues
+NVDA,NVIDIA,GPUs and AI accelerators,2021,2021-01-31,16675.0,10-K,Revenues
+NVDA,NVIDIA,GPUs and AI accelerators,2022,2022-01-30,26914.0,10-K,Revenues
+NVDA,NVIDIA,GPUs and AI accelerators,2023,2023-01-29,26974.0,10-K,Revenues
+NVDA,NVIDIA,GPUs and AI accelerators,2024,2024-01-28,60922.0,10-K,Revenues
+AMD,AMD,"CPUs, GPUs and data center",2019,2019-12-28,6731.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AMD,AMD,"CPUs, GPUs and data center",2020,2020-12-26,9763.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AMD,AMD,"CPUs, GPUs and data center",2021,2021-12-25,16434.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AMD,AMD,"CPUs, GPUs and data center",2022,2022-12-31,23601.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AMD,AMD,"CPUs, GPUs and data center",2023,2023-12-30,22680.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AMD,AMD,"CPUs, GPUs and data center",2024,2024-12-28,25785.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+INTC,Intel,CPUs and client/data center,2019,2019-12-28,71965.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+INTC,Intel,CPUs and client/data center,2020,2020-12-26,77867.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+INTC,Intel,CPUs and client/data center,2021,2021-12-25,79024.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+INTC,Intel,CPUs and client/data center,2022,2022-12-31,63054.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+INTC,Intel,CPUs and client/data center,2023,2023-12-30,54228.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+INTC,Intel,CPUs and client/data center,2024,2024-12-28,53101.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+QCOM,Qualcomm,Mobile SoCs and connectivity,2019,2019-09-29,24273.0,10-K,Revenues
+QCOM,Qualcomm,Mobile SoCs and connectivity,2020,2020-09-27,23531.0,10-K,Revenues
+QCOM,Qualcomm,Mobile SoCs and connectivity,2021,2021-09-26,33566.0,10-K,Revenues
+QCOM,Qualcomm,Mobile SoCs and connectivity,2022,2022-09-25,44200.0,10-K,Revenues
+QCOM,Qualcomm,Mobile SoCs and connectivity,2023,2023-09-24,35820.0,10-K,Revenues
+QCOM,Qualcomm,Mobile SoCs and connectivity,2024,2024-09-29,38962.0,10-K,Revenues
+MU,Micron,DRAM and NAND memory,2019,2019-08-29,23406.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MU,Micron,DRAM and NAND memory,2020,2020-09-03,21435.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MU,Micron,DRAM and NAND memory,2021,2021-09-02,27705.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MU,Micron,DRAM and NAND memory,2022,2022-09-01,30758.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MU,Micron,DRAM and NAND memory,2023,2023-08-31,15540.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MU,Micron,DRAM and NAND memory,2024,2024-08-29,25111.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+TXN,Texas Instruments,Analog and embedded processing,2019,2019-12-31,14383.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+TXN,Texas Instruments,Analog and embedded processing,2020,2020-12-31,14461.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+TXN,Texas Instruments,Analog and embedded processing,2021,2021-12-31,18344.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+TXN,Texas Instruments,Analog and embedded processing,2022,2022-12-31,20028.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+TXN,Texas Instruments,Analog and embedded processing,2023,2023-12-31,17519.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+TXN,Texas Instruments,Analog and embedded processing,2024,2024-12-31,15641.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+ADI,Analog Devices,"Analog, mixed-signal and DSP",2019,2019-11-02,5991.1,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+ADI,Analog Devices,"Analog, mixed-signal and DSP",2020,2020-10-31,5603.1,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+ADI,Analog Devices,"Analog, mixed-signal and DSP",2021,2021-10-30,7318.3,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+ADI,Analog Devices,"Analog, mixed-signal and DSP",2022,2022-10-29,12014.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+ADI,Analog Devices,"Analog, mixed-signal and DSP",2023,2023-10-28,12305.5,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+ADI,Analog Devices,"Analog, mixed-signal and DSP",2024,2024-11-02,9427.2,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AVGO,Broadcom,Semiconductors and infrastructure software,2019,2019-11-03,22597.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AVGO,Broadcom,Semiconductors and infrastructure software,2020,2020-11-01,23888.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AVGO,Broadcom,Semiconductors and infrastructure software,2021,2021-10-31,27450.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AVGO,Broadcom,Semiconductors and infrastructure software,2022,2022-10-30,33203.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AVGO,Broadcom,Semiconductors and infrastructure software,2023,2023-10-29,35819.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+AVGO,Broadcom,Semiconductors and infrastructure software,2024,2024-11-03,51574.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+NXPI,NXP Semiconductors,Automotive and industrial,2019,2019-12-31,8877.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+NXPI,NXP Semiconductors,Automotive and industrial,2020,2020-12-31,8612.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+NXPI,NXP Semiconductors,Automotive and industrial,2021,2021-12-31,11063.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+NXPI,NXP Semiconductors,Automotive and industrial,2022,2022-12-31,13205.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+NXPI,NXP Semiconductors,Automotive and industrial,2023,2023-12-31,13276.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+NXPI,NXP Semiconductors,Automotive and industrial,2024,2024-12-31,12614.0,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MRVL,Marvell,Data infrastructure semiconductors,2020,2020-02-01,2699.2,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MRVL,Marvell,Data infrastructure semiconductors,2021,2021-01-30,2968.9,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MRVL,Marvell,Data infrastructure semiconductors,2022,2022-01-29,4462.4,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MRVL,Marvell,Data infrastructure semiconductors,2023,2023-01-28,5919.6,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+MRVL,Marvell,Data infrastructure semiconductors,2024,2024-02-03,5507.7,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+GFS,GlobalFoundries,Foundry (contract manufacturing),2019,2019-12-31,5812.8,20-F,Revenue
+GFS,GlobalFoundries,Foundry (contract manufacturing),2020,2020-12-31,4850.5,20-F,Revenue
+GFS,GlobalFoundries,Foundry (contract manufacturing),2021,2021-12-31,6585.1,20-F,Revenue
+GFS,GlobalFoundries,Foundry (contract manufacturing),2022,2022-12-31,8108.0,20-F,Revenue
+GFS,GlobalFoundries,Foundry (contract manufacturing),2023,2023-12-31,7392.0,20-F,Revenue
+GFS,GlobalFoundries,Foundry (contract manufacturing),2024,2024-12-31,6750.0,20-F,Revenue
+KLAC,KLA,Semiconductor process control equipment,2019,2019-06-30,4568.9,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+KLAC,KLA,Semiconductor process control equipment,2020,2020-06-30,5806.4,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+KLAC,KLA,Semiconductor process control equipment,2021,2021-06-30,6918.7,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+KLAC,KLA,Semiconductor process control equipment,2022,2022-06-30,9211.9,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+KLAC,KLA,Semiconductor process control equipment,2023,2023-06-30,10496.1,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
+KLAC,KLA,Semiconductor process control equipment,2024,2024-06-30,9812.2,10-K,RevenueFromContractWithCustomerExcludingAssessedTax
